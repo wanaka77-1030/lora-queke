@@ -1,0 +1,23 @@
+# 训练现场与中间产物，不进仓库
+train/
+code/
+notes/
+tmp/
+work/
+logs/
+venv/
+__pycache__/
+*.pyc
+*.log
+
+# 大数据集与权重备份（权重走 Release 附件，不进 git）
+*.safetensors
+*.pt
+*.ckpt
+*.zip
+*.7z
+
+# 系统垃圾
+Thumbs.db
+.DS_Store
+desktop.ini
