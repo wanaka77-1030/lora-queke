@@ -99,12 +99,19 @@ bad anatomy, bad hands, extra fingers, watermark, signature, artist name, text
 
 ## 授权与声明
 
-**权重：仅限非商业使用**（完整条款见 [LICENSE](LICENSE)）。Anima 版的两个权重继承底模 `anima-base-v1.0` 的 CircleStone Labs Non-Commercial License（另叠加 NVIDIA 对衍生模型的条款），**这一层不是我们选的，也无法解除**。
+这个仓库用两套条款，不是因为想搞复杂，是因为上游给了我们两套。
+
+| 内容 | 许可 | 能商用吗 |
+|---|---|---|
+| `queke-v3.safetensors` | **Apache 2.0** | ✅ 能，但必须携带 [NOTICE](NOTICE) 里的署名 |
+| 文档、示例图、以后的脚本 | **Apache 2.0** | ✅ 能 |
+| `queke-anima-A` / `-B` | 非商业（继承底模） | ❌ 不能，见 [LICENSE.ANIMA-NC](LICENSE.ANIMA-NC) |
+| 鹊可这个角色本身 | 不属于我们 | ⚠ 自己评估 IP 风险 |
+
+Apache 2.0 是 OSI 认证的开源许可（全文见 [LICENSE](LICENSE)）。它允许商用，但第 4(d) 条要求任何再分发的人必须保留 NOTICE 里的归属声明——这是许可条件，不遵守就自动失去授权。
+
+Anima 那两个权重的限制来自 `anima-base-v1.0` 的 CircleStone Labs Non-Commercial License（叠加 NVIDIA 对衍生模型的条款）。**这一层不是我们选的，也解除不了**：上游没把商用权交给我们，我们就没法交给你。
 
 **生成的图：我们不主张任何权利。** 发布、二创、做同人志都随意。但鹊可是 HoYoverse《星布谷地》的角色，形象权利归原版权方，不因本模型而获得授权——**商用请自行评估 IP 风险**。
 
-**不得搬运**：不要把权重（含融合、量化、继续训练的版本）传到收费下载、付费会员、含分成或含募捐的平台，也不要架成收费服务。
-
-需要商业授权、或者认为本仓库有侵权之处，请联系我们（见 LICENSE 文末）。转发请注明出处。
-
-各底模与依赖的许可证清单：[NOTICES.md](NOTICES.md)
+需要商业授权、或者认为本仓库有侵权之处，请联系我们（见 [NOTICE](NOTICE) 末尾）。各底模与依赖的许可证清单：[NOTICES.md](NOTICES.md)。

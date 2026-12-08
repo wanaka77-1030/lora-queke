@@ -1,0 +1,61 @@
+                    queke LoRA — NOTICE
+   Copyright 2026 五月风雪 (GitHub: wanaka77-1030)
+
+This product includes the "queke" character LoRA and its documentation,
+created by 五月风雪 and licensed to you under the Apache License,
+Version 2.0 (see the file LICENSE).
+
+======================================================================
+REQUIRED ATTRIBUTION  /  必须保留的署名
+======================================================================
+
+When you redistribute this LoRA, a merged model containing it, or a
+service/product built on it, you must retain this NOTICE file and
+include the following attribution in your model card, README or credits:
+
+    queke (Trixie) character LoRA by 五月风雪
+    https://github.com/wanaka77-1030/lora-queke
+
+======================================================================
+UPSTREAM COMPONENTS  /  上游组件及其各自的许可
+======================================================================
+
+This LoRA was trained on top of models that are NOT part of this
+release and remain under their own licenses:
+
+  circlestone-labs/Anima (anima-base-v1.0)
+      CircleStone Labs Non-Commercial License
+      + NVIDIA Open Model License Agreement (Anima is a derivative of
+        Cosmos-Predict2-2B-Text2Image)
+      ⚠ The two weights built on it — queke-anima-A.safetensors and
+        queke-anima-B.safetensors — are NOT covered by the Apache 2.0
+        grant in this repository. They are non-commercial only.
+        See the file LICENSE.ANIMA-NC.
+
+  OnomaAIResearch/Illustrious-XL-v2.0
+      CreativeML Open RAIL-M
+
+  Alibaba Qwen Team — qwen_3_06b text encoder, qwen_image_vae
+      License not yet confirmed for these exact files; treat as the
+      stricter of (Apache-2.0 / Qwen Research License) until verified.
+      See NOTICES.md.
+
+  HoYoverse — the character Trixie / 鹊可
+      Not licensed by anyone in this chain. Character rights belong to
+      the original copyright holder regardless of any software license.
+
+Commercial use of the Anima weights, or any use of generated content in
+a way that touches the character IP, requires permissions that this
+repository cannot grant.
+
+======================================================================
+CONTACT  /  联系方式
+======================================================================
+
+商业授权 · 许可范畴澄清 · 侵权甲倒请求
+Commercial licensing, license clarification, takedown requests:
+
+    [待填]
+
+This NOTICE is part of the Apache License 2.0 attribution requirements
+(clause 4(d)). Keep it with any redistribution of this work.

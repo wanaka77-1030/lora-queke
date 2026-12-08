@@ -1,0 +1,57 @@
+LICENSE FOR THE ANIMA WEIGHTS  /  Anima 版权重的许可说明
+queke-anima-A.safetensors · queke-anima-B.safetensors
+
+────────────────────────────────────────────────────────────────
+为什么这两个文件单独一份许可
+────────────────────────────────────────────────────────────────
+
+本仓库的其余内容适用 Apache License 2.0（见 LICENSE）。但这两个权重
+是在 anima-base-v1.0 之上训练得到的**衍生模型**，而 anima-base-v1.0
+采用 CircleStone Labs Non-Commercial License，并且它本身又是
+NVIDIA Cosmos-Predict2-2B-Text2Image 的衍生模型，附带 NVIDIA Open
+Model License Agreement 对衍生链的约束。
+
+上游没有把商业使用权交给我们，我们也就无法把它交给你。
+任何人——包括本仓库作者——都无权解除这一层限制；若 Anima 上游日后
+放宽条款，本文件随之失效。
+
+
+────────────────────────────────────────────────────────────────
+条款 / Terms
+────────────────────────────────────────────────────────────────
+
+可以：
+  · 个人学习、研究、自娱自乐地使用与微调
+  · 生成图片并公开发布、二次创作、用于同人志等非商业场景
+  · 在非收费平台之间转发权重（须附带本文件与 NOTICES.md）
+  · 在你的评测、教程里使用它生成的样张
+
+不可以（除非获得上游与本仓库作者的双重书面授权）：
+  · 出售这两个权重文件，或含它们的融合／量化／继续训练版本
+  · 把它们嵌入任何盈利产品（游戏、应用、美术管线交付物）
+  · 架成收费 API、会员制生图站，或任何按次/按月收费的服务入口
+  · 上传到收费下载、含分成或含募捐机制的平台
+
+生成的图片：CircleStone 与 NVIDIA 的条款均**不限制产物**（官方原话是
+"the non-commercial restriction applies only to the Model, and not to
+Outputs"）。所以真正限制你商用出图的从来不是这份文件，而是鹊可 / Trixie
+这个角色本身——她属于 HoYoverse，不受本仓库任何条款的授权。
+
+需要商业授权：见 NOTICE 末尾的联系方式。
+
+
+────────────────────────────────────────────────────────────────
+Why these two files carry a separate license
+────────────────────────────────────────────────────────────────
+
+Everything else in this repository is Apache-2.0 licensed. These two
+weights are derivative models of anima-base-v1.0, which is released
+under the CircleStone Labs Non-Commercial License (and, being a
+derivative of NVIDIA Cosmos-Predict2-2B-Text2Image, also subject to the
+NVIDIA Open Model License Agreement). Commercial rights were never
+granted upstream, so they cannot be granted here.
+
+Non-commercial restrictions apply to the MODEL only, not to the OUTPUTS:
+you may publish and even sell images generated with these weights.
+What still limits you is the character herself — Trixie / 鹊可 belongs to
+HoYoverse and is not licensed by this repository.

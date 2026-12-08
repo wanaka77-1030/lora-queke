@@ -99,12 +99,19 @@ Reason: halftone dots and flat colour get destroyed by img2img refinement — re
 
 ## License & disclaimer
 
-**Weights: non-commercial only.** Full terms in [LICENSE](LICENSE). The two Anima weights inherit the CircleStone Labs Non-Commercial License of their base model `anima-base-v1.0` (plus NVIDIA's terms for derivative models). **That restriction is not ours to choose, and it cannot be lifted.**
+This repository carries **two licenses**, not by preference but because our upstreams gave us two.
 
-**Generated images: we claim nothing.** Publish them, remix them, put them in a doujinshi — all fine. But Trixie is a HoYoverse character from *Petit Planet*; her character rights belong to the rights holder and are **not** granted by this model. Assess IP risk yourself before any commercial use.
+| Content | License | Commercial OK |
+|---|---|---|
+| `queke-v3.safetensors` | **Apache 2.0** | ✅ yes, provided you keep the attribution in [NOTICE](NOTICE) |
+| Docs, example images, scripts | **Apache 2.0** | ✅ yes |
+| `queke-anima-A` / `-B` | Non-commercial (inherited) | ❌ no — see [LICENSE.ANIMA-NC](LICENSE.ANIMA-NC) |
+| The character Trixie herself | Not ours to license | ⚠ assess IP risk yourself |
 
-**Do not re-host** the weights (including merged, quantized or further-trained versions) on paid-download, paywalled, revenue-sharing or donation-based platforms, and do not serve them behind a paid product.
+Apache 2.0 is an OSI-approved open-source license (full text in [LICENSE](LICENSE)). It permits commercial use, but clause 4(d) requires every redistributor to carry the attribution in [NOTICE](NOTICE). That is a condition of the grant — drop it and you lose the license.
 
-For commercial licensing, or to report an IP concern, contact us (see the end of LICENSE). Attribution appreciated when redistributing.
+The two Anima weights inherit the CircleStone Labs Non-Commercial License of `anima-base-v1.0` (plus NVIDIA's terms for derivative models). **We did not choose that layer and we cannot lift it:** commercial rights were never granted to us, so we have none to pass on.
 
-Upstream license chain: [NOTICES.md](NOTICES.md)
+**Generated images: we claim nothing.** Publish them, remix them, put them in a doujinshi — all fine. But Trixie is a HoYoverse character from *Petit Planet*; her rights belong to the rights holder and are **not** granted by this model. Assess IP risk before any commercial use.
+
+For commercial licensing or to report an IP concern, contact us (end of [NOTICE](NOTICE)). Upstream license chain: [NOTICES.md](NOTICES.md).
