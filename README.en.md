@@ -6,6 +6,11 @@ Character LoRA for **Trixie (鹊可)** from HoYoverse's *Petit Planet* / 《星�
 
 **One word is enough.** Appearance tags were deliberately removed from the training captions, so the trigger word `queke` carries the whole look. Do **not** add hair / eye / outfit / species tags — they push the result back toward the base model's defaults.
 
+> **⚠ About the Apache-2.0 badge on the right**: GitHub stamps it automatically from LICENSE,
+> and it applies only to the **docs, code and `queke-v3.safetensors`**.
+> `queke-anima-A` and `queke-anima-B` are **non-commercial** (imposed by the base model,
+> see [LICENSE.ANIMA-NC](LICENSE.ANIMA-NC)). This repository is multi-licensed — don't trust the badge alone.
+
 ---
 
 ## Quick start
@@ -101,10 +106,13 @@ Reason: halftone dots and flat colour get destroyed by img2img refinement — re
 
 | What | License | Commercial |
 |---|---|---|
-| `queke-v3.safetensors`, docs, example images | [Apache 2.0](LICENSE), keep the attribution in [NOTICE](NOTICE) | ✅ |
+| `queke-v3.safetensors`, docs, code | [Apache 2.0](LICENSE), keep the attribution in [NOTICE](NOTICE) | ✅ |
+| `examples/` images (i.e. generated output) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | ✅ with attribution
 | `queke-anima-A` / `-B` | [Non-commercial](LICENSE.ANIMA-NC) (inherited from the base model, cannot be lifted) | ❌ |
 | The character Trixie | Belongs to HoYoverse, see [IP-NOTICE.md](IP-NOTICE.md) | — |
 
 **Images you generate: to the extent we hold any rights in them, we license those to you under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** — commercial use, adaptation and redistribution allowed with attribution (format in [NOTICE](NOTICE)).
 Mind the boundary in that sentence: whether an AI-generated image is a work at all, and who owns it, is unsettled across jurisdictions. We can only dispose of **our own contribution**. Trixie's character rights belong to HoYoverse and CC BY cannot license them — **read [IP-NOTICE.md](IP-NOTICE.md) before anything involving money** (merch, crowdfunding, publications, trademarks).
+Not a contradiction: the base models disclaim rights over **outputs**, while our attribution request covers only **our own contribution** — the first is not a grant from us, the second does not alter the first.
+
 Upstream license chain: [NOTICES.md](NOTICES.md). Commercial licensing and takedown requests: [NOTICE](NOTICE).

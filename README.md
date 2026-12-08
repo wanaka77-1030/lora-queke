@@ -6,6 +6,11 @@
 
 **提示词里只写一个词就能出她。** 训练时我们刻意把外貌描述从标注里删掉了，长相完全由触发词 `queke` 承载。所以**不要再写发色、瞳色、服装、物种**——写了反而会把画面推回底模的默认形象。
 
+> **⚠ 关于右侧那个 Apache-2.0 标签**：那是 GitHub 读到 LICENSE 文件后自动打的，
+> 只适用于**文档、代码与 `queke-v3.safetensors`**。
+> `queke-anima-A` 和 `queke-anima-B` 是**非商业**的（底模强加，见 [LICENSE.ANIMA-NC](LICENSE.ANIMA-NC)）。
+> 本仓库是复合许可，别只看那个标签。
+
 ---
 
 ## 快速上手
@@ -101,10 +106,13 @@ bad anatomy, bad hands, extra fingers, watermark, signature, artist name, text
 
 | 内容 | 许可 | 商用 |
 |---|---|---|
-| `queke-v3.safetensors`、文档、示例图 | [Apache 2.0](LICENSE)，须保留 [NOTICE](NOTICE) 里的署名 | ✅ |
+| `queke-v3.safetensors`、文档、代码 | [Apache 2.0](LICENSE)，须保留 [NOTICE](NOTICE) 里的署名 | ✅ |
+| `examples/` 示例图（即生成图） | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) | ✅ 须署名
 | `queke-anima-A` / `-B` | [非商业](LICENSE.ANIMA-NC)（继承底模，解除不了） | ❌ |
 | 鹊可这个角色 | 归 HoYoverse，见 [IP-NOTICE.md](IP-NOTICE.md) | — |
 
 **生成的图片：只要我们对它享有任何权利，这部分一律按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 授权给你**——可商用、可修改、可再分发，须署名（署名格式见 [NOTICE](NOTICE)）。
 注意这句话的边界：AI 生成物是否构成作品、权利归谁，各法域尚无定论，我们**只处分自己那一份贡献**。鹊可的形象权利归 HoYoverse，CC BY 许可不了它——**涉及收钱的场景（周边、众筹、出版、商标）请先读 [IP-NOTICE.md](IP-NOTICE.md)**。
+两者不矛盾：上游底模放开的，是**底模作者对产物不主张权利**；我们要署名的，是**我们自己的那份贡献**（选角、调参、训练、示例）。前者不是后者给的许可，后者也不改变前者。
+
 上游许可链见 [NOTICES.md](NOTICES.md)；商业授权或侵权申诉见 [NOTICE](NOTICE) 末尾。

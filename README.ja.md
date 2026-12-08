@@ -6,6 +6,11 @@ HoYoverse『星布谷地 / Petit Planet』に登場する **Trixie（鹊可）**
 
 **単語ひとつで描けます。** 学習時のキャプションから外見タグを意図的に削除したため、見た目はすべてトリガーワード `queke` が担います。髪色・瞳・服装・種族のタグを**追加しないでください**——ベースモデルの初期値に引き戻されます。
 
+> **⚠ 右側の Apache-2.0 バッジについて**：これは GitHub が LICENSE ファイルから自動表示しているだけで、
+> 適用されるのは**ドキュメント・コード・`queke-v3.safetensors`** のみです。
+> `queke-anima-A` と `queke-anima-B` は**非商用**です（ベースモデルにより規定、[LICENSE.ANIMA-NC](LICENSE.ANIMA-NC) 参照）。
+> 本リポジトリは複合ライセンスです。バッジだけを見ないでください。
+
 ---
 
 ## クイックスタート
@@ -101,10 +106,13 @@ Weight は [Releases](https://github.com/wanaka77-1030/lora-queke/releases) か�
 
 | 対象 | ライセンス | 商用 |
 |---|---|---|
-| `queke-v3.safetensors`・ドキュメント・サンプル画像 | [Apache 2.0](LICENSE)（[NOTICE](NOTICE) の帰属表記を保持） | ✅ |
+| `queke-v3.safetensors`・ドキュメント・スクリプト | [Apache 2.0](LICENSE)（[NOTICE](NOTICE) の帰属表記を保持） | ✅ |
+| `examples/` のサンプル画像（＝生成成果物） | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) | ✅ 出典表記つき可
 | `queke-anima-A` / `-B` | [非商用](LICENSE.ANIMA-NC)（ベースモデルから継承、解除不可） | ❌ |
 | キャラクター自体 | HoYoverse に帰属、[IP-NOTICE.md](IP-NOTICE.md) 参照 | — |
 
 **生成画像について当方が権利を有する範囲で、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) の条件で許諾します**——商用・改変・再配布可、出典表記が必要（表記例は [NOTICE](NOTICE)）。
 ただしこの一文の適用範囲にご注意ください。AI 生成物が著作権で保護されるか、その権利が誰に帰するかは各国で未確定です。当方が処分できるのは**当方の貢献部分のみ**で、Trixie（鹊可）のキャラクター権利は HoYoverse に帰属し、CC BY では許諾できません。**グッズ・クラウドファンディング・出版・商標など金銭の絡む用途では、必ず [IP-NOTICE.md](IP-NOTICE.md) を先にお読みください。**
+矛盾していません。ベースモデル側が開放したのは「成果物について権利を主張しない」ということであり、当方の表記要求は「当方の貢献分」に対するものです。前者は当方からの許諾ではなく、後者は前者を変えません。
+
 上位ライセンス一覧：[NOTICES.md](NOTICES.md)。商用・権利に関する問い合わせ：[NOTICE](NOTICE) 末尾。
