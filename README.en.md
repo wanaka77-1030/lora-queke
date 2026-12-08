@@ -97,23 +97,13 @@ Reason: halftone dots and flat colour get destroyed by img2img refinement — re
 
 ---
 
-## License & disclaimer
+## License
 
-This repository carries **two licenses**, not by preference but because our upstreams gave us two.
-
-| Content | License | Commercial OK |
+| What | License | Commercial |
 |---|---|---|
-| `queke-v3.safetensors` | **Apache 2.0** | ✅ yes, provided you keep the attribution in [NOTICE](NOTICE) |
-| Docs, example images, scripts | **Apache 2.0** | ✅ yes |
-| `queke-anima-A` / `-B` | Non-commercial (inherited) | ❌ no — see [LICENSE.ANIMA-NC](LICENSE.ANIMA-NC) |
-| The character Trixie herself | **Not licensed by anyone here** | ❌ see [IP-NOTICE.md](IP-NOTICE.md) |
+| `queke-v3.safetensors`, docs, example images | [Apache 2.0](LICENSE), keep the attribution in [NOTICE](NOTICE) | ✅ |
+| `queke-anima-A` / `-B` | [Non-commercial](LICENSE.ANIMA-NC) (inherited from the base model, cannot be lifted) | ❌ |
+| The character Trixie | Belongs to HoYoverse, see [IP-NOTICE.md](IP-NOTICE.md) | — |
 
-Apache 2.0 is an OSI-approved open-source license (full text in [LICENSE](LICENSE)). It permits commercial use, but clause 4(d) requires every redistributor to carry the attribution in [NOTICE](NOTICE). That is a condition of the grant — drop it and you lose the license.
-
-The two Anima weights inherit the CircleStone Labs Non-Commercial License of `anima-base-v1.0` (plus NVIDIA's terms for derivative models). **We did not choose that layer and we cannot lift it:** commercial rights were never granted to us, so we have none to pass on.
-
-**Generated images: we claim nothing.** Publish them, remix them, put them in a doujinshi — all fine. But Trixie is a HoYoverse character from *Petit Planet*; her rights belong to the rights holder and are **not** granted by this model. Assess IP risk before any commercial use.
-
-For commercial licensing or to report an IP concern, contact us (end of [NOTICE](NOTICE)). Upstream license chain: [NOTICES.md](NOTICES.md).
-
-**Please also read** [IP-NOTICE.md](IP-NOTICE.md). miHoYo states in its Honkai: Star Rail fan-work guidelines (V3.0, Q&A 6) that *AI-generated artwork violates the rule against "extracting official content models and selling it", and is not authorized for merchandise*. So using images from this model for physical goods, trademarks or copyright registration is not permitted. Personal fan use is fine.
+**We claim nothing over the images you generate** — publish them, remix them, put them in a doujinshi.
+Upstream license chain: [NOTICES.md](NOTICES.md). Commercial licensing and takedown requests: [NOTICE](NOTICE).

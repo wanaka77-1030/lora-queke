@@ -97,23 +97,13 @@ bad anatomy, bad hands, extra fingers, watermark, signature, artist name, text
 
 ---
 
-## 授权与声明
+## 授权
 
-这个仓库用两套条款，不是因为想搞复杂，是因为上游给了我们两套。
-
-| 内容 | 许可 | 能商用吗 |
+| 内容 | 许可 | 商用 |
 |---|---|---|
-| `queke-v3.safetensors` | **Apache 2.0** | ✅ 能，但必须携带 [NOTICE](NOTICE) 里的署名 |
-| 文档、示例图、以后的脚本 | **Apache 2.0** | ✅ 能 |
-| `queke-anima-A` / `-B` | 非商业（继承底模） | ❌ 不能，见 [LICENSE.ANIMA-NC](LICENSE.ANIMA-NC) |
-| 鹊可这个角色本身 | **不属于我们，也没人授权过** | ❌ 见 [IP-NOTICE.md](IP-NOTICE.md) |
+| `queke-v3.safetensors`、文档、示例图 | [Apache 2.0](LICENSE)，须保留 [NOTICE](NOTICE) 里的署名 | ✅ |
+| `queke-anima-A` / `-B` | [非商业](LICENSE.ANIMA-NC)（继承底模，解除不了） | ❌ |
+| 鹊可这个角色 | 归 HoYoverse，见 [IP-NOTICE.md](IP-NOTICE.md) | — |
 
-Apache 2.0 是 OSI 认证的开源许可（全文见 [LICENSE](LICENSE)）。它允许商用，但第 4(d) 条要求任何再分发的人必须保留 NOTICE 里的归属声明——这是许可条件，不遵守就自动失去授权。
-
-Anima 那两个权重的限制来自 `anima-base-v1.0` 的 CircleStone Labs Non-Commercial License（叠加 NVIDIA 对衍生模型的条款）。**这一层不是我们选的，也解除不了**：上游没把商用权交给我们，我们就没法交给你。
-
-**生成的图：我们不主张任何权利。** 发布、二创、做同人志都随意。但鹊可是 HoYoverse《星布谷地》的角色，形象权利归原版权方，不因本模型而获得授权——**商用请自行评估 IP 风险**。
-
-需要商业授权、或者认为本仓库有侵权之处，请联系我们（见 [NOTICE](NOTICE) 末尾）。各底模与依赖的许可证清单：[NOTICES.md](NOTICES.md)。
-
-**另外这份一定要看**：[IP-NOTICE.md](IP-NOTICE.md) —— 角色 IP 的实际边界。米哈游在《崩坏：星穹铁道》同人指引 V3.0 补充问答里写明「**AI 制图违反同人制品规则中"提取官方内容模型并销售的盈利行为"，不予授权**」，也就是说用本模型生成的形象做实体周边、申请商标、登记著作权，目前都是不被允许的。同人自娱完全没问题。
+**生成的图片我们不主张任何权利**，发布、二创、上同人志都随意。
+上游许可链见 [NOTICES.md](NOTICES.md)；商业授权或侵权申诉见 [NOTICE](NOTICE) 末尾。
