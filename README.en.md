@@ -99,6 +99,12 @@ Reason: halftone dots and flat colour get destroyed by img2img refinement — re
 
 ## License & disclaimer
 
-Fan-made derivative work of a game character. All rights to the original character belong to the rights holder. Not affiliated with or endorsed by them.
+**Weights: non-commercial only.** Full terms in [LICENSE](LICENSE). The two Anima weights inherit the CircleStone Labs Non-Commercial License of their base model `anima-base-v1.0` (plus NVIDIA's terms for derivative models). **That restriction is not ours to choose, and it cannot be lifted.**
 
-Released under **CC BY-NC 4.0**: you may share and adapt with attribution, **for non-commercial use only**. See [LICENSE](LICENSE).
+**Generated images: we claim nothing.** Publish them, remix them, put them in a doujinshi — all fine. But Trixie is a HoYoverse character from *Petit Planet*; her character rights belong to the rights holder and are **not** granted by this model. Assess IP risk yourself before any commercial use.
+
+**Do not re-host** the weights (including merged, quantized or further-trained versions) on paid-download, paywalled, revenue-sharing or donation-based platforms, and do not serve them behind a paid product.
+
+For commercial licensing, or to report an IP concern, contact us (see the end of LICENSE). Attribution appreciated when redistributing.
+
+Upstream license chain: [NOTICES.md](NOTICES.md)

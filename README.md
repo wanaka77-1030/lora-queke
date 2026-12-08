@@ -97,8 +97,14 @@ bad anatomy, bad hands, extra fingers, watermark, signature, artist name, text
 
 ---
 
-## 声明
+## 授权与声明
 
-本模型为游戏角色的同人衍生创作。角色相关权利归原版权方所有，本模型不暗示任何官方合作或授权。
+**权重：仅限非商业使用**（完整条款见 [LICENSE](LICENSE)）。Anima 版的两个权重继承底模 `anima-base-v1.0` 的 CircleStone Labs Non-Commercial License（另叠加 NVIDIA 对衍生模型的条款），**这一层不是我们选的，也无法解除**。
 
-以 **CC BY-NC 4.0** 发布：可转载、可修改、需署名，**不得用于商业用途**。详见 [LICENSE](LICENSE)。
+**生成的图：我们不主张任何权利。** 发布、二创、做同人志都随意。但鹊可是 HoYoverse《星布谷地》的角色，形象权利归原版权方，不因本模型而获得授权——**商用请自行评估 IP 风险**。
+
+**不得搬运**：不要把权重（含融合、量化、继续训练的版本）传到收费下载、付费会员、含分成或含募捐的平台，也不要架成收费服务。
+
+需要商业授权、或者认为本仓库有侵权之处，请联系我们（见 LICENSE 文末）。转发请注明出处。
+
+各底模与依赖的许可证清单：[NOTICES.md](NOTICES.md)
