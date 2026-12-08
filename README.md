@@ -106,7 +106,7 @@ bad anatomy, bad hands, extra fingers, watermark, signature, artist name, text
 | `queke-v3.safetensors` | **Apache 2.0** | ✅ 能，但必须携带 [NOTICE](NOTICE) 里的署名 |
 | 文档、示例图、以后的脚本 | **Apache 2.0** | ✅ 能 |
 | `queke-anima-A` / `-B` | 非商业（继承底模） | ❌ 不能，见 [LICENSE.ANIMA-NC](LICENSE.ANIMA-NC) |
-| 鹊可这个角色本身 | 不属于我们 | ⚠ 自己评估 IP 风险 |
+| 鹊可这个角色本身 | **不属于我们，也没人授权过** | ❌ 见 [IP-NOTICE.md](IP-NOTICE.md) |
 
 Apache 2.0 是 OSI 认证的开源许可（全文见 [LICENSE](LICENSE)）。它允许商用，但第 4(d) 条要求任何再分发的人必须保留 NOTICE 里的归属声明——这是许可条件，不遵守就自动失去授权。
 
@@ -115,3 +115,5 @@ Anima 那两个权重的限制来自 `anima-base-v1.0` 的 CircleStone Labs Non-
 **生成的图：我们不主张任何权利。** 发布、二创、做同人志都随意。但鹊可是 HoYoverse《星布谷地》的角色，形象权利归原版权方，不因本模型而获得授权——**商用请自行评估 IP 风险**。
 
 需要商业授权、或者认为本仓库有侵权之处，请联系我们（见 [NOTICE](NOTICE) 末尾）。各底模与依赖的许可证清单：[NOTICES.md](NOTICES.md)。
+
+**另外这份一定要看**：[IP-NOTICE.md](IP-NOTICE.md) —— 角色 IP 的实际边界。米哈游在《崩坏：星穹铁道》同人指引 V3.0 补充问答里写明「**AI 制图违反同人制品规则中"提取官方内容模型并销售的盈利行为"，不予授权**」，也就是说用本模型生成的形象做实体周边、申请商标、登记著作权，目前都是不被允许的。同人自娱完全没问题。

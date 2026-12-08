@@ -106,7 +106,7 @@ bad anatomy, bad hands, extra fingers, watermark, signature, artist name, text
 | `queke-v3.safetensors` | **Apache 2.0** | ✅ 가능 ([NOTICE](NOTICE)의 귀속 표기를 유지할 때) |
 | 문서, 예시 이미지, 스크립트 | **Apache 2.0** | ✅ 가능 |
 | `queke-anima-A` / `-B` | 비상업(상속) | ❌ 불가 — [LICENSE.ANIMA-NC](LICENSE.ANIMA-NC) 참고 |
-| Trixie 캐릭터 자체 | 우리에게 그 권리가 없음 | ⚠ IP 리스크 직접 판단 |
+| Trixie 캐릭터 자체 | **아무도 권한을 부여하지 않았습니다** | ❌ [IP-NOTICE.md](IP-NOTICE.md) 참고 |
 
 Apache 2.0 는 OSI 인증된 오픈소스 라이선스입니다(전문은 [LICENSE](LICENSE)). 상업 이용을 허용하지만 제 4(d) 조에 따라 재배포하는 사람은 NOTICE 의 귀속 표기를 그대로 두어야 합니다. 이는 허락의 조건이므로 지키지 않으면 라이선스를 잃습니다.
 
@@ -115,3 +115,5 @@ Anima 버전 두 가중치는 `anima-base-v1.0` 의 CircleStone Labs Non-Commerc
 **생성 이미지에 대해서는 어떤 권리도 주장하지 않습니다.** 공개, 2차 창작, 동인지 수록 모두 가능합니다. 단, Trixie(鹊可) 는 HoYoverse 《星布谷地 / Petit Planet》의 캐릭터이므로 캐릭터에 대한 권리는 원 저작권자에게 있으며, 본 모델로부터 부여되는 것이 **아닙니다**.
 
 상업 라이선스나 권리 관련 문의는 [NOTICE](NOTICE) 맨 아래로. 상위 모델 라이선스 목록: [NOTICES.md](NOTICES.md).
+
+**이것도 꼭 보세요**: [IP-NOTICE.md](IP-NOTICE.md). miHoYo 는 Honkai: Star Rail 2차 창작 가이드라인 V3.0 Q&A 에서 "AI 제작물은 공식 콘텐츠 모델을 추출해 판매하는 행위에 해당하므로 굿즈 제작을 승인하지 않는다" 고 명시했습니다. 이 모델로 만든 이미지로 굿즈를 만들거나 상표·저작권 등록은 불가합니다. 개인 2차 창작은 문제없습니다.

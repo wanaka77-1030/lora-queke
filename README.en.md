@@ -106,7 +106,7 @@ This repository carries **two licenses**, not by preference but because our upst
 | `queke-v3.safetensors` | **Apache 2.0** | ✅ yes, provided you keep the attribution in [NOTICE](NOTICE) |
 | Docs, example images, scripts | **Apache 2.0** | ✅ yes |
 | `queke-anima-A` / `-B` | Non-commercial (inherited) | ❌ no — see [LICENSE.ANIMA-NC](LICENSE.ANIMA-NC) |
-| The character Trixie herself | Not ours to license | ⚠ assess IP risk yourself |
+| The character Trixie herself | **Not licensed by anyone here** | ❌ see [IP-NOTICE.md](IP-NOTICE.md) |
 
 Apache 2.0 is an OSI-approved open-source license (full text in [LICENSE](LICENSE)). It permits commercial use, but clause 4(d) requires every redistributor to carry the attribution in [NOTICE](NOTICE). That is a condition of the grant — drop it and you lose the license.
 
@@ -115,3 +115,5 @@ The two Anima weights inherit the CircleStone Labs Non-Commercial License of `an
 **Generated images: we claim nothing.** Publish them, remix them, put them in a doujinshi — all fine. But Trixie is a HoYoverse character from *Petit Planet*; her rights belong to the rights holder and are **not** granted by this model. Assess IP risk before any commercial use.
 
 For commercial licensing or to report an IP concern, contact us (end of [NOTICE](NOTICE)). Upstream license chain: [NOTICES.md](NOTICES.md).
+
+**Please also read** [IP-NOTICE.md](IP-NOTICE.md). miHoYo states in its Honkai: Star Rail fan-work guidelines (V3.0, Q&A 6) that *AI-generated artwork violates the rule against "extracting official content models and selling it", and is not authorized for merchandise*. So using images from this model for physical goods, trademarks or copyright registration is not permitted. Personal fan use is fine.

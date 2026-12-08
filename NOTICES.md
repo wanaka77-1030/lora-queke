@@ -36,7 +36,11 @@ Qwen-Image-2.1 (7.1B)       Qwen Research License      权重仅限研究/非商
 CircleStone、NVIDIA、CreativeML、Qwen 四方的条款**均不对产物（Outputs）主张权利**。
 
 但**角色本身是另一回事**：鹊可 / Trixie 是 HoYoverse《星布谷地 / Petit Planet》的角色，
-其形象权利归原版权方，不受上述任何一条许可影响。将生成内容商用前请自行评估风险。
+其形象权利归原版权方，不受上述任何一条许可影响。
+
+米哈游在《崩坏：星穹铁道》同人指引 V3.0 补充问答中已就 AI 制图明确表态：
+**「AI 制图违反同人制品规则中『提取官方内容模型并销售的盈利行为』，不予授权」**。
+完整说明与出处见 [IP-NOTICE.md](IP-NOTICE.md)。
 
 ## 未随本仓库分发的内容
 

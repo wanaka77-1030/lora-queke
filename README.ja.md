@@ -106,7 +106,7 @@ Weight は [Releases](https://github.com/wanaka77-1030/lora-queke/releases) か�
 | `queke-v3.safetensors` | **Apache 2.0** | ✅ 可（[NOTICE](NOTICE) の帰属表記の保持が条件） |
 | ドキュメント・サンプル画像・スクリプト | **Apache 2.0** | ✅ 可 |
 | `queke-anima-A` / `-B` | 非商用（継承） | ❌ 不可。[LICENSE.ANIMA-NC](LICENSE.ANIMA-NC) を参照 |
-| キャラクターそのもの | 当方に権利がない | ⚠ IP リスクは自己判断 |
+| キャラクターそのもの | **誰もライセンスしていません** | ❌ [IP-NOTICE.md](IP-NOTICE.md) 参照 |
 
 Apache 2.0 は OSI 承認済みのオープンソースライセンスです（全文は [LICENSE](LICENSE)）。商用利用可ですが、第 4(d) 条により再配布者は NOTICE の帰属表記を保持しなければなりません。これは許諾の条件であり、外せばライセンスは失効します。
 
@@ -115,3 +115,5 @@ Anima 版の 2 つの Weight は `anima-base-v1.0` の CircleStone Labs Non-Comm
 **生成画像については一切の権利を主張しません。** 公開・二次創作・同人誌への収録は自由です。ただし Trixie（鹊可）は HoYoverse『星布谷地』のキャラクターであり、その権利は原著作権者に帰属します。本モデルから付与されるもの**ではありません**。
 
 商用ライセンスや権利に関するお問い合わせは [NOTICE](NOTICE) 末尾まで。上位モデルのライセンス一覧：[NOTICES.md](NOTICES.md)。
+
+**こちらも必ずお読みください**：[IP-NOTICE.md](IP-NOTICE.md)。miHoYo は『崩壊：スターレイル』二次創作ガイドライン V3.0 の Q&A で「AI 制作物は公式コンテンツモデルの抽出・販売に該当するためグッズ化を認めない」と明記しています。本モデルの生成画像でグッズを作る・商標登録する・著作権登録するのは認められません。個人の同人活動は問題ありません。
