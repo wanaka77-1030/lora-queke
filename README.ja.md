@@ -105,5 +105,6 @@ Weight は [Releases](https://github.com/wanaka77-1030/lora-queke/releases) か�
 | `queke-anima-A` / `-B` | [非商用](LICENSE.ANIMA-NC)（ベースモデルから継承、解除不可） | ❌ |
 | キャラクター自体 | HoYoverse に帰属、[IP-NOTICE.md](IP-NOTICE.md) 参照 | — |
 
-**生成画像については一切の権利を主張しません。** 公開・二次創作・同人誌収録は自由です。
+**生成画像について当方が権利を有する範囲で、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) の条件で許諾します**——商用・改変・再配布可、出典表記が必要（表記例は [NOTICE](NOTICE)）。
+ただしこの一文の適用範囲にご注意ください。AI 生成物が著作権で保護されるか、その権利が誰に帰するかは各国で未確定です。当方が処分できるのは**当方の貢献部分のみ**で、Trixie（鹊可）のキャラクター権利は HoYoverse に帰属し、CC BY では許諾できません。**グッズ・クラウドファンディング・出版・商標など金銭の絡む用途では、必ず [IP-NOTICE.md](IP-NOTICE.md) を先にお読みください。**
 上位ライセンス一覧：[NOTICES.md](NOTICES.md)。商用・権利に関する問い合わせ：[NOTICE](NOTICE) 末尾。

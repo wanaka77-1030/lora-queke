@@ -7,6 +7,14 @@ Copyright 2026 五月风雪 (GitHub: wanaka77-1030)
     queke (Trixie) character LoRA by 五月风雪
     https://github.com/wanaka77-1030/lora-queke
 
+生成图片的署名格式（CC BY 4.0 要求三件事：署名、许可证链接、说明是否改动）：
+
+    image generated with the "queke" LoRA by 五月风雪
+    https://github.com/wanaka77-1030/lora-queke  ·  CC BY 4.0
+    （若你修改过该图，请注明 changed）
+
+⚠ 这份署名要求只约束我们这一份贡献，不覆盖角色形象本身，见 IP-NOTICE.md。
+
 上游模型各自保留自己的许可，见 NOTICES.md。
 Anima 那两个权重是非商业的，见 LICENSE.ANIMA-NC。
 角色权利归 HoYoverse，见 IP-NOTICE.md。

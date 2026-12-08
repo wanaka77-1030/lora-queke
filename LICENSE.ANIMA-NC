@@ -5,7 +5,7 @@ Non-Commercial License；该底模又是 NVIDIA Cosmos-Predict2-2B 的衍生，
 另叠加 NVIDIA Open Model License Agreement。商业使用权没有授予我们，
 因此我们也无法授予你。
 
-可以：个人学习研究；非商业发布生成的图片；在非收费平台之间转发（须附本文件）。
+可以：个人学习研究；发布生成的图片（上游对产物不作商业限制）；在非收费平台之间转发（须附本文件）。
 不可以：销售这两个权重，或含它们的融合／量化／续训版本；把它们嵌入盈利产品；
         架成收费 API 或会员制生图服务。
 
@@ -15,7 +15,7 @@ Non-Commercial License；该底模又是 NVIDIA Cosmos-Predict2-2B 的衍生，
 EN: These weights derive from anima-base-v1.0 and inherit its CircleStone Labs
 Non-Commercial License (plus NVIDIA's terms for derivative models). We were
 never granted commercial rights, so we cannot grant them. Personal use,
-non-commercial publication of generated images, and mirrors on free platforms
-are allowed; selling the weights in any form, embedding them in a monetized
+publication of generated images (upstream places no commercial limit on
+outputs), and mirrors on free platforms are allowed; selling the weights in any form, embedding them in a monetized
 product, or serving them behind a paid API is not. Upstream terms do not
 restrict outputs — the character IP does. See NOTICE for contact.

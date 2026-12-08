@@ -105,5 +105,6 @@ bad anatomy, bad hands, extra fingers, watermark, signature, artist name, text
 | `queke-anima-A` / `-B` | [非商业](LICENSE.ANIMA-NC)（继承底模，解除不了） | ❌ |
 | 鹊可这个角色 | 归 HoYoverse，见 [IP-NOTICE.md](IP-NOTICE.md) | — |
 
-**生成的图片我们不主张任何权利**，发布、二创、上同人志都随意。
+**生成的图片：只要我们对它享有任何权利，这部分一律按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 授权给你**——可商用、可修改、可再分发，须署名（署名格式见 [NOTICE](NOTICE)）。
+注意这句话的边界：AI 生成物是否构成作品、权利归谁，各法域尚无定论，我们**只处分自己那一份贡献**。鹊可的形象权利归 HoYoverse，CC BY 许可不了它——**涉及收钱的场景（周边、众筹、出版、商标）请先读 [IP-NOTICE.md](IP-NOTICE.md)**。
 上游许可链见 [NOTICES.md](NOTICES.md)；商业授权或侵权申诉见 [NOTICE](NOTICE) 末尾。

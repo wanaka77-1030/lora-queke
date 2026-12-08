@@ -105,5 +105,6 @@ Reason: halftone dots and flat colour get destroyed by img2img refinement — re
 | `queke-anima-A` / `-B` | [Non-commercial](LICENSE.ANIMA-NC) (inherited from the base model, cannot be lifted) | ❌ |
 | The character Trixie | Belongs to HoYoverse, see [IP-NOTICE.md](IP-NOTICE.md) | — |
 
-**We claim nothing over the images you generate** — publish them, remix them, put them in a doujinshi.
+**Images you generate: to the extent we hold any rights in them, we license those to you under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** — commercial use, adaptation and redistribution allowed with attribution (format in [NOTICE](NOTICE)).
+Mind the boundary in that sentence: whether an AI-generated image is a work at all, and who owns it, is unsettled across jurisdictions. We can only dispose of **our own contribution**. Trixie's character rights belong to HoYoverse and CC BY cannot license them — **read [IP-NOTICE.md](IP-NOTICE.md) before anything involving money** (merch, crowdfunding, publications, trademarks).
 Upstream license chain: [NOTICES.md](NOTICES.md). Commercial licensing and takedown requests: [NOTICE](NOTICE).
