@@ -116,3 +116,7 @@ Mind the boundary in that sentence: whether an AI-generated image is a work at a
 Not a contradiction: the base models disclaim rights over **outputs**, while our attribution request covers only **our own contribution** — the first is not a grant from us, the second does not alter the first.
 
 Upstream license chain: [NOTICES.md](NOTICES.md). Commercial licensing and takedown requests: [NOTICE](NOTICE).
+
+
+<img width="1194" height="703" alt="image" src="https://github.com/user-attachments/assets/598995f9-6bbe-469a-8d48-bdea3f4ab0a0" />
+
